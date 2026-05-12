@@ -61,7 +61,7 @@ dependencies = [
     "opentelemetry-sdk==1.27.0",
     "opentelemetry-semantic-conventions==0.48b0",
     "opentelemetry-util-http==0.48b0",
-    "pandas[excel,output-formatting,performance]~=2.2.2",
+    "pandas[excel,output-formatting,performance]~=3.0.3",
     "psycogreen~=1.0.2",
     "psycopg2-binary~=2.9.6",
     "pycryptodome==3.19.1",
